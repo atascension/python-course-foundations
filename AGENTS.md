@@ -20,6 +20,8 @@ Include both files in each topic folder.
 
 ## Teach with examples, then build one final project
 
+Use examples from varied contexts in Think Like a Programmer and the other teaching blocks. Choose scenarios, sample data, and practice tasks that differ from the final project. Save the actual project scenario and its worked examples for the final project block.
+
 Follow this sequence when creating, revising, or reviewing course material.
 
 1. Introduce the concept in plain language. Explain the problem it solves and when to use it. Use a real-world analogy when it helps.
