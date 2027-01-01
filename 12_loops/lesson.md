@@ -1,8 +1,16 @@
 # Repeat instructions with `for` and `while`
 
-A **loop** repeats a block of instructions. Use a `for` loop when you want to do something with each item in a list. Use a `while` loop when you want to repeat a step as long as a condition holds. Each pass through the repeated block, or **loop body**, is called an **iteration**.
+## Definition
 
-## Go through a list with `for`
+A **loop** repeats a block of instructions. The repeated block is the **loop body**. Each pass through it is called an **iteration**.
+
+## Why It Exists
+
+When repeated instructions are copied into the code, changing how often they run means adding or removing copies. A loop lets Python repeat the same instructions without copying them. A `for` loop can run them once per item in a list. A `while` loop keeps running them while its condition is true.
+
+## Anatomy
+
+### Go through a list with `for`
 
 Read `for color in colors` as “for each color in the list, do the indented step.” The word `in` connects `color`, the **loop variable**, to `colors`, the list Python takes items from. Python assigns the current item to the loop variable at the start of each pass. The colon ends the first line of the loop, and the indented line belongs to its body.
 
@@ -31,9 +39,24 @@ print(total_minutes)
 
 Python uses `0` when it reads `total_minutes + 15`. Then it reassigns `total_minutes` to `15`. The output is `15`.
 
+### Repeat while a condition holds
+
+`while` tells Python to check a condition before every pass. It runs the indented body when the condition gives `True`. When the condition gives `False`, it skips the body and moves past the loop. A **counter** is a variable that tracks how many times something has happened. Updating a counter inside the loop can make the condition become false so the loop stops.
+
+```python
+repeats = 0
+while repeats < 1:
+    print("Ready")
+    repeats = repeats + 1
+```
+
+`repeats` starts at `0`. Since `0 < 1` gives `True`, Python displays `Ready` and adds one to `repeats`. It then checks `1 < 1`, which gives `False`. The output is one line, `Ready`. Both indented instructions are part of the loop body.
+
+## Practical Example
+
 ### Code along with session lengths
 
-Start [loops.py](loops.py) with the list from the previous lesson. Set `total_minutes` to zero because you have yet to add a session. Use `for` to take each `session_minutes` from the list and add it to the total. Put the display line at the left margin, outside the loop body, so it runs once after both passes.
+Open [loops.py](loops.py). It starts with the list from the previous lesson and gives `total_minutes` the starting value `0`. Each pass of the `for` loop takes one `session_minutes` value from the list and adds it to the total. The display line is at the left margin, outside the loop body, so it runs once after both passes.
 
 ```python
 session_lengths = [15, 20]
@@ -49,19 +72,6 @@ print(total_minutes)
 | Second | `20` | `15 + 20` gives `35`. |
 
 After the loop, `print(total_minutes)` displays `35`.
-
-## Repeat while a condition holds
-
-`while` tells Python to check a condition before every pass. It runs the indented body when the condition gives `True`. When the condition gives `False`, it skips the body and moves past the loop. A **counter** is a variable that tracks how many times something has happened. Updating a counter inside the loop can make the condition become false so the loop stops.
-
-```python
-repeats = 0
-while repeats < 1:
-    print("Ready")
-    repeats = repeats + 1
-```
-
-`repeats` starts at `0`. Since `0 < 1` gives `True`, Python displays `Ready` and adds one to `repeats`. It then checks `1 < 1`, which gives `False`. The output is one line, `Ready`. Both indented instructions are part of the loop body.
 
 ### Code along with a counter
 
@@ -87,5 +97,12 @@ Run the full file. The first line is the session total. The next two lines come 
 0
 1
 ```
+
+## Common Use Cases
+
+- Use `for` to show each item on a shopping list.
+- Use `for` to add up a list of scores or prices.
+- Use `while` to keep taking guesses until someone gets the right answer.
+- Use `while` to retry a step while the number of attempts is below a limit.
 
 [Python documentation · `for` statements](https://docs.python.org/3/tutorial/controlflow.html#for-statements) · [Python documentation · `while` statements](https://docs.python.org/3/reference/compound_stmts.html#the-while-statement)

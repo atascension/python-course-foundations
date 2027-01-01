@@ -1,10 +1,18 @@
 # Add and compare numbers with operators
 
-A program can add up how many pages you read or check whether you reached a reading goal. An **operator** is a symbol that tells Python what operation to perform. Use arithmetic operators for calculations and comparison operators when you need a true-or-false answer.
+## Definition
 
-The code-along uses `+`, `==`, `<`, and `>=`. Use the charts to look up the other symbols as you need them.
+An **operator** is a symbol that tells Python what operation to perform. **Arithmetic operators** perform calculations. **Comparison operators** check how two values relate and give a true-or-false answer for the numbers in this lesson.
 
-## Add two numbers
+## Why It Exists
+
+Python needs an instruction for what to do with the values it has. An arithmetic operator tells it which calculation to perform. A comparison operator tells it which relationship to check so the program can use the true-or-false result.
+
+## Anatomy
+
+The code-along uses `+`, `==`, `<`, and `>=`. Use the tables to look up the other symbols as you need them.
+
+### Add two numbers
 
 The arithmetic operator `+` adds the number on its left to the number on its right. In `2 + 3`, those numbers are `2` and `3` and the result is `5`. When you put a calculation inside the parentheses of `print()`, Python works out the result first and then displays it.
 
@@ -16,7 +24,7 @@ print(2 + 3)
 5
 ```
 
-### Arithmetic operators
+#### Arithmetic operators
 
 Try one `print()` call at a time. Python does the calculation inside the parentheses and displays the result.
 
@@ -30,13 +38,13 @@ Try one `print()` call at a time. Python does the calculation inside the parenth
 | `%` | Modulo | Gives the remainder after division. Two fits into seven three times, with one left over. | `print(7 % 2)` | `1` |
 | `**` | Exponentiation | Raises the left number to the power on the right. Here, two to the third power is two times two times two. | `print(2 ** 3)` | `8` |
 
-## Compare two values
+### Compare two values
 
 A **comparison** asks a question about two values. It produces a Boolean result, `True` when the comparison holds and `False` when it does not. `=` assigns a value to a name. `==` checks whether two values are equal.
 
 Read each call on its own. Python compares the two numbers inside the parentheses, then `print()` displays the resulting Boolean value.
 
-### Comparison operators
+#### Comparison operators
 
 | Symbol | Name | What it asks | Example | Output |
 | --- | --- | --- | --- | --- |
@@ -49,7 +57,7 @@ Read each call on its own. Python compares the two numbers inside the parenthese
 
 `8 == 9` gives `False` because eight and nine are different. `8 < 9` gives `True` because eight is smaller. `45 >= 45` gives `True` because both numbers are 45 and the comparison includes equality.
 
-## Code along with a reading goal
+## Practical Example
 
 Open [operators.py](operators.py). Give the pages already read and the extra pages their own names. On the third line, Python looks up both numbers, adds them, and assigns the result to `total_pages`. The first `print()` call displays that total.
 
@@ -78,5 +86,11 @@ True
 ```
 
 Change `extra_pages` to `10` and run it again. The total is now `20`. It is neither exactly 15 nor below 20. It is at least 15, so only the last comparison gives `True`.
+
+## Common Use Cases
+
+- Add the amounts on a receipt to get a total.
+- Compare two counts to see whether they are equal.
+- Check whether a number falls below a limit or reaches a minimum.
 
 [Python documentation · Arithmetic operators](https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations) · [Python documentation · Exponentiation](https://docs.python.org/3/reference/expressions.html#the-power-operator) · [Python documentation · Value comparisons](https://docs.python.org/3/reference/expressions.html#value-comparisons)

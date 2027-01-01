@@ -1,8 +1,16 @@
 # Recognize four Python data types
 
-A **data type** tells Python what kind of value it is working with. The kind matters because it affects what Python can do with the value. A study session name is text you can show to someone. The minutes studied are a number you can use in a calculation.
+## Definition
 
-## Read one value of each type
+A **data type** tells Python what kind of value it is working with. Four common types are strings, integers, floats, and Booleans.
+
+## Why It Exists
+
+A program handles text, numbers, and true-or-false values in different ways. A value’s data type tells Python which operations it can perform and how those operations behave. Knowing the type helps you choose a value the program can use for the task.
+
+## Anatomy
+
+### Read one value of each type
 
 | Python type | Use it for | How to read the example |
 | --- | --- | --- |
@@ -20,7 +28,7 @@ Read each call on its own. `print()` displays the value it receives. For a strin
 | `print(1.5)` | `1.5` |
 | `print(False)` | `False` |
 
-## How Python knows the type
+### How Python knows the type
 
 Python is **dynamically typed**. You can create a variable without **declaring** its type, which means writing a type for the variable ahead of time. As the program runs, Python uses the type of the value you assign. This is what **at runtime** means.
 
@@ -33,7 +41,7 @@ minutes = "15"
 
 In the first line, `minutes` is the variable name, `=` assigns the value on the right to that name, and `15` is a whole number (`int`). The second line connects the same name to `"15"`, a string (`str`) because the digits are inside quotation marks. The terminal stays blank because both lines only assign values.
 
-## Compare with Java
+### Compare with Java
 
 Java is **statically typed**. Each variable has a type that Java checks before the program runs. In this example, `int` before `minutes` declares it as a whole-number variable. The `=` sign assigns a value, and a semicolon ends each instruction.
 
@@ -44,7 +52,7 @@ minutes = "15";
 
 The first line gives `minutes` a valid whole-number value. Java reports an error before the program runs because the second line tries to put text in an `int` variable.
 
-## Find the types in the script
+## Practical Example
 
 Open [data_types.py](data_types.py). In the first four instructions, `=` gives each value a name. Python uses the type of the value on the right of each `=`. `session_name` names the text, `minutes` names the whole number, `planned_hours` names the decimal number, and `session_complete` names the Boolean.
 
@@ -56,5 +64,12 @@ Python practice
 1.5
 False
 ```
+
+## Common Use Cases
+
+- Use a string for a name, label, or message.
+- Use an integer for a count, such as the number of sessions attended.
+- Use a float for a measurement that can have a fractional part, such as a distance of `2.5` miles.
+- Use a Boolean for yes-or-no information, such as whether a task is complete.
 
 [Python documentation · Numbers and text](https://docs.python.org/3/tutorial/introduction.html) · [Python documentation · Boolean type](https://docs.python.org/3/library/stdtypes.html#boolean-type-bool) · [Python documentation · Assignment](https://docs.python.org/3/reference/simple_stmts.html#assignment-statements) · [Java Language Specification · Types](https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html)
