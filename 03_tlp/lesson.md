@@ -1,38 +1,79 @@
 # Think Like a Programmer
 
-Before you write a program, work out what it needs to know and what it should do. A plan helps you spot gaps. For example, a library message that says “Your book is ready” leaves two questions open. Which book is ready, and when can the reader pick it up?
+A lot of people get stuck at the same point when they’re learning Python. You follow a tutorial from start to finish, and the code makes sense as the instructor explains it. Then you open a blank file to build something on your own and have no idea what the program should do, what you need to find out first, or where to even start.
+
+The instructor has already made those decisions by the time you see the first line of code. A tutorial can explain every line and skip how the instructor figured out what to write. After a few tutorials, you’ve seen a lot of Python. Now you have to work out which pieces you need and how they fit together.
+
+This is where thinking like a programmer comes in. It means deciding what problem you’re trying to solve and working out the steps in plain English before you write code.
+
+In this course, we’ll explain what problem each new Python idea helps you solve. When we build a program together, you’ll use your plan to decide which ideas fit each task.
 
 ## 1. Identify the problem
 
-Say who needs help and what they should get back. A librarian needs a short pickup reminder to give to a reader. The reminder should say which book to pick up and on what day.
+Decide who the program is for and what you want it to do for them. Start with these questions.
+
+- Who needs help, and what are they trying to do?
+- What’s getting in their way?
+- What information do I have, and what do I still need to find out?
+- What rules or limits does the program need to follow?
+- What result should the person get?
+- How will I know whether the program solved the problem?
+
+Put the goal, the information you’ll need, and the result you expect into a sentence or two. That gives you something to check when you run the program.
+
+### Work backward with AI
+
+Copy this prompt into an AI assistant and replace the last line with what you were given. If you’re looking at a program you can try, describe what it does.
+
+```text
+I’m learning Python. Help me work backward from the material below to figure
+out what problem it’s meant to solve. Use plain English.
+
+Tell me what you think someone is trying to accomplish and point to the details
+that support your answer. Say what you’re assuming. If something important is
+unclear, ask me one question at a time. If I can’t answer, leave that detail open.
+
+When we have enough information, help me write the problem in one or two
+sentences. Include who needs help, what they’re trying to do, what information
+the program can use, and what result the person should get. Note any rules we
+need to follow. Stop there so I can plan how to solve it.
+
+[Paste what you were given, or describe what you observed.]
+```
 
 ## 2. Break the problem into smaller tasks
 
-Describe the work in plain English and put the tasks in the order they need to happen.
+Now work out how to get from the information you have to the result you want. **Pseudocode** is a plan that describes what a program should do, step by step. Write each action in plain English on its own line, then put the lines in the order they need to happen. Read the plan from top to bottom to check for missing steps before you write any Python. If a task still feels too big to explain clearly, split it into smaller actions until you can say what happens in each one.
 
-1. Ask the librarian for the book title and pickup day.
-2. Put the title and day into a sentence.
-3. Show the finished reminder.
+Say you want a program to work out the total cost of several tickets at the same price.
+
+```text
+Ask how many tickets the person wants.
+Ask how much one ticket costs.
+Multiply the number of tickets by the price of one ticket.
+Show the total cost.
+```
+
+The first two lines gather the information the program needs. The third calculates the total, and the last shows it to the person. If they want 3 tickets at $8 each, the total should be **$24**.
+
+When you write your own pseudocode, ask yourself these questions.
+
+- What has to happen first to get the result I want?
+- What information does each task need, and where will it come from?
+- Which task still has several actions I could write down separately?
 
 ## 3. Choose the concepts that fit
 
-A **programming concept** is an idea you can use to tell a computer what to do. Pick an idea that fits each task.
+A **programming concept** is an idea you can use to tell a computer what to do. Read each task and ask which idea in Python would help you carry it out. Say how the idea helps with that particular task. If you’re unsure what to use, ask how to do that one task in Python.
 
-| Task | Concept |
-| --- | --- |
-| Ask for the title and pickup day. | **Input** is information a program receives. Here, the librarian enters two pieces of information. |
-| Put those details into a sentence. | **Text** is the words a program can work with. Combine the title and day with the words that appear in every reminder. |
-| Show the finished reminder. | **Output** is information a program gives back. Here, it’s the complete reminder. |
+- What do I need Python to do for this task?
+- Which tasks on my list can I complete with the Python concepts I already know?
+- If I’m stuck on a task, is there a Python concept I haven’t learned yet that I could look up?
 
 ## 4. Turn the plan into code
 
-**Code** is the set of instructions you write in a programming language. Once you’ve learned how to receive input, put text together, and show output in Python, you can turn each of these tasks into instructions a computer can follow.
+**Code** is the set of instructions you write in a programming language. Keep your plain-English plan beside you and translate one task at a time into Python. When you run the program, compare what it does with the result you described in step 1. If the result is different, walk through your tasks again to see where the program went off track.
 
-## Try the plan by hand
-
-Imagine the librarian enters **Garden Birds** and **Friday**. Follow the three tasks in order and predict the message. Then try again with **Night Sky** and **Tuesday**.
-
-- With **Garden Birds** and **Friday**, the message is “Pick up Garden Birds on Friday.”
-- With **Night Sky** and **Tuesday**, the message is “Pick up Night Sky on Tuesday.”
-
-In both cases, the sentence follows the same pattern. The title and day come from what the librarian entered.
+- Which task am I turning into code now?
+- What should happen when I run what I’ve written so far?
+- If I get a different result, what’s the first task I should check?
